@@ -1,0 +1,8 @@
+{
+  "description": "观察角色日常空间：日程播报、角色自主活动、手游UI、好感互动。",
+  "entry": "client/dist/index.html",
+  "name": "角色日常观察",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "character-daily-watch"
+}

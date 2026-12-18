@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "角色日常观察",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "角色养成",
+    "日常观察",
+    "好感度"
+  ],
+  "summary": "手游风角色观察：日程播报、戳戳与好感养成",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
